@@ -6,7 +6,7 @@
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-shashikantshah.com.np-FF8C00?style=flat-square&logo=googlechrome&logoColor=white)](https://shashikantshah.com.np/)
 [![LinkedIn](https://img.shields.io/badge/-shashikant--shah-blue?style=flat-square&logo=Linkedin&logoColor=white)](https://www.linkedin.com/in/shashikant-shah/)
-[![Gmail](https://img.shields.io/badge/-passion4goal@gmail.com-c14438?style=flat-square&logo=Gmail&logoColor=white)](mailto:passion4goal@gmail.com)
+[![Gmail](https://img.shields.io/badge/-shashikantshah.tech@gmail.com-c14438?style=flat-square&logo=Gmail&logoColor=white)](mailto:shashikantshah.tech@gmail.com)
 [![Instagram](https://img.shields.io/badge/-shashikant__001-E4405F?style=flat-square&logo=instagram&logoColor=white)](https://www.instagram.com/shashikant_001/)
 <img src="https://komarev.com/ghpvc/?username=shashikant-sk&label=Profile%20views&color=FF8C00&style=flat-square" alt="Profile views" />
 
@@ -29,7 +29,7 @@ On any given day I'm usually building **AI automations in n8n** that connect Ope
 - 🌍 4+ years experience · 40+ projects delivered · 4 companies worked
 - 👯 Open to collaborating with founders and teams building AI-powered or full-stack products
 - 💬 Ask me about AI automation (n8n/OpenAI), MERN/Next.js, or technical SEO — always happy to help
-- 📫 Reach me at **passion4goal@gmail.com** or via the links above
+- 📫 Reach me at **shashikantshah.tech@gmail.com** or via the links above
 
 ---
 
@@ -70,14 +70,9 @@ On any given day I'm usually building **AI automations in n8n** that connect Ope
 
 <img alt="GitHub Streak" src="https://github-readme-streak-stats.herokuapp.com/?user=shashikant-sk&theme=react&hide_border=true" width="100%" style="max-width:700px" />
 
-<br/>
-
-<img alt="Shashikant's GitHub Stats" src="https://github-readme-stats.vercel.app/api?username=shashikant-sk&show_icons=true&hide_border=true&theme=react&count_private=true" width="48%" />
-<img alt="Top Languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shashikant-sk&layout=compact&hide_border=true&theme=react" width="48%" />
-
 </div>
 
-> 💡 **Note:** GitHub stats cards are served from free, third-party demo instances. If one shows as a broken image, it's just temporarily asleep — refresh in a minute, or self-host your own via [github-readme-stats](https://github.com/anuraghazra/github-readme-stats#deploy-on-your-own).
+> 💡 **Note:** the "overall stats" and "top languages" cards from `github-readme-stats` are left out here — the public `vercel.app` demo instance is currently over its usage limit and returns broken images instead of rendering. If you want those cards back, [self-host your own instance](https://github.com/anuraghazra/github-readme-stats#deploy-on-your-own) (free on Vercel, ~5 minutes) and swap in your own URL — that instance won't hit shared rate limits.
 
 ---
 
@@ -110,7 +105,7 @@ Have a project, an automation idea, or just want to connect? I usually respond w
 
 |  |  |
 |---|---|
-| 📧 **Email** | [passion4goal@gmail.com](mailto:passion4goal@gmail.com) |
+| 📧 **Email** | [shashikantshah.tech@gmail.com](mailto:shashikantshah.tech@gmail.com) |
 | 📞 **Phone** | [+977 9845451010](tel:+9779845451010) |
 | 🌐 **Website** | [shashikantshah.com.np](https://shashikantshah.com.np/) |
 | 💼 **LinkedIn** | [linkedin.com/in/shashikant-shah](https://www.linkedin.com/in/shashikant-shah/) |
@@ -121,7 +116,7 @@ Have a project, an automation idea, or just want to connect? I usually respond w
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-shashikantshah.com.np-FF8C00?style=for-the-badge&logo=googlechrome&logoColor=white)](https://shashikantshah.com.np/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shashikant-shah/)
-[![Email](https://img.shields.io/badge/Email-Say%20Hi-c14438?style=for-the-badge&logo=gmail&logoColor=white)](mailto:passion4goal@gmail.com)
+[![Email](https://img.shields.io/badge/Email-Say%20Hi-c14438?style=for-the-badge&logo=gmail&logoColor=white)](mailto:shashikantshah.tech@gmail.com)
 
 </div>
 
