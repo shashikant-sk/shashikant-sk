@@ -29,7 +29,7 @@ On any given day I'm usually building **AI automations in n8n** that connect Ope
 - 🌍 4+ years experience · 40+ projects delivered · 4 companies worked
 - 👯 Open to collaborating with founders and teams building AI-powered or full-stack products
 - 💬 Ask me about AI automation (n8n/OpenAI), MERN/Next.js, or technical SEO — always happy to help
-- 📫 Reach me at **passion4goal@gmail.com** or via the links above
+- 📫 Reach me at **shashikantshah.tech@gmail.com** or via the links above
 
 ---
 
@@ -104,7 +104,7 @@ A few things from [my portfolio](https://shashikantshah.com.np/#portfolio):
 
 Have a project, an automation idea, or just want to connect?
 
-📧 **Email:** [passion4goal@gmail.com](mailto:passion4goal@gmail.com)
+📧 **Email:** [shashikantshah.tech@gmail.com](mailto:shashikantshah.tech@gmail.com)
 📞 **Phone:** +977 9845451010
 🌐 **Website:** [shashikantshah.com.np](https://shashikantshah.com.np/)
 💼 **LinkedIn:** [linkedin.com/in/shashikant-shah](https://www.linkedin.com/in/shashikant-shah/)
