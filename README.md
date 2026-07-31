@@ -29,7 +29,7 @@ On any given day I'm usually building **AI automations in n8n** that connect Ope
 - 🌍 4+ years experience · 40+ projects delivered · 4 companies worked
 - 👯 Open to collaborating with founders and teams building AI-powered or full-stack products
 - 💬 Ask me about AI automation (n8n/OpenAI), MERN/Next.js, or technical SEO — always happy to help
-- 📫 Reach me at **shashikantshah.tech@gmail.com** or via the links above
+- 📫 Reach me at **passion4goal@gmail.com** or via the links above
 
 ---
 
@@ -68,14 +68,16 @@ On any given day I'm usually building **AI automations in n8n** that connect Ope
 
 <div align="center">
 
-<img alt="Shashikant's GitHub Stats" src="https://github-readme-stats.vercel.app/api?username=shashikant-sk&show_icons=true&hide_border=true&theme=react&count_private=true" width="49%" />
-<img alt="Top Languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shashikant-sk&layout=compact&hide_border=true&theme=react" width="35%" />
+<img alt="GitHub Streak" src="https://github-readme-streak-stats.herokuapp.com/?user=shashikant-sk&theme=react&hide_border=true" width="100%" style="max-width:700px" />
 
-<img alt="GitHub Streak" src="https://github-readme-streak-stats.herokuapp.com/?user=shashikant-sk&theme=react&hide_border=true" width="49%" />
+<br/>
+
+<img alt="Shashikant's GitHub Stats" src="https://github-readme-stats.vercel.app/api?username=shashikant-sk&show_icons=true&hide_border=true&theme=react&count_private=true" width="48%" />
+<img alt="Top Languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shashikant-sk&layout=compact&hide_border=true&theme=react" width="48%" />
 
 </div>
 
-> **Note:** if the cards above don't render, it's almost always because the free `vercel.app`/`herokuapp.com` demo deployments for these stats services are asleep or rate‑limited — not a broken link. Refresh the page after a minute, or [deploy your own instance](https://github.com/anuraghazra/github-readme-stats#deploy-on-your-own) of `github-readme-stats` for a stats card that always stays up.
+<sub>💡 If a card above shows only as a broken-image link instead of rendering: that specific `vercel.app`/`herokuapp.com` demo deployment is asleep or rate-limited. Refresh after a minute, or <a href="https://github.com/anuraghazra/github-readme-stats#deploy-on-your-own">deploy your own instance</a> for a card that always stays up.</sub>
 
 ---
 
@@ -102,17 +104,29 @@ A few things from [my portfolio](https://shashikantshah.com.np/#portfolio):
 
 ## 📬 Contact Me
 
-Have a project, an automation idea, or just want to connect?
-
-📧 **Email:** [shashikantshah.tech@gmail.com](mailto:shashikantshah.tech@gmail.com)
-📞 **Phone:** +977 9845451010
-🌐 **Website:** [shashikantshah.com.np](https://shashikantshah.com.np/)
-💼 **LinkedIn:** [linkedin.com/in/shashikant-shah](https://www.linkedin.com/in/shashikant-shah/)
-
-I usually respond within 24–48 hours.
+Have a project, an automation idea, or just want to connect? I usually respond within **24–48 hours**.
 
 <div align="center">
 
-© Shashikant Shah
+|  |  |
+|---|---|
+| 📧 **Email** | [passion4goal@gmail.com](mailto:passion4goal@gmail.com) |
+| 📞 **Phone** | [+977 9845451010](tel:+9779845451010) |
+| 🌐 **Website** | [shashikantshah.com.np](https://shashikantshah.com.np/) |
+| 💼 **LinkedIn** | [linkedin.com/in/shashikant-shah](https://www.linkedin.com/in/shashikant-shah/) |
+
+</div>
+
+<div align="center">
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-shashikantshah.com.np-FF8C00?style=for-the-badge&logo=googlechrome&logoColor=white)](https://shashikantshah.com.np/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shashikant-shah/)
+[![Email](https://img.shields.io/badge/Email-Say%20Hi-c14438?style=for-the-badge&logo=gmail&logoColor=white)](mailto:passion4goal@gmail.com)
+
+</div>
+
+<div align="center">
+
+<sub>© Shashikant Shah — Software Engineer, Growth Marketer &amp; AI Automation Specialist</sub>
 
 </div>
