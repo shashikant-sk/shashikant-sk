@@ -77,7 +77,7 @@ On any given day I'm usually building **AI automations in n8n** that connect Ope
 
 </div>
 
-<sub>💡 If a card above shows only as a broken-image link instead of rendering: that specific `vercel.app`/`herokuapp.com` demo deployment is asleep or rate-limited. Refresh after a minute, or <a href="https://github.com/anuraghazra/github-readme-stats#deploy-on-your-own">deploy your own instance</a> for a card that always stays up.</sub>
+> 💡 **Note:** GitHub stats cards are served from free, third-party demo instances. If one shows as a broken image, it's just temporarily asleep — refresh in a minute, or self-host your own via [github-readme-stats](https://github.com/anuraghazra/github-readme-stats#deploy-on-your-own).
 
 ---
 
