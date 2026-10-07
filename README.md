@@ -26,7 +26,7 @@ On any given day I'm usually building **AI automations in n8n** that connect Ope
 - 🔭 Currently working as **Digital Marketing Manager @ Durbar Digital**
 - 🌱 Deepening my skills in AI workflow automation, data structures & algorithms
 - 🎓 B.Tech CSE, **KIIT University** — CGPA 9.0/10
-- 🌍 4+ years experience · 40+ projects delivered · 4 companies worked
+- 🌍 5+ years experience · 60+ projects delivered · 4 companies worked
 - 👯 Open to collaborating with founders and teams building AI-powered or full-stack products
 - 💬 Ask me about AI automation (n8n/OpenAI), MERN/Next.js, or technical SEO — always happy to help
 - 📫 Reach me at **shashikantshah.tech@gmail.com** or via the links above
