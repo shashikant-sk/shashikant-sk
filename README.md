@@ -23,7 +23,7 @@ I started out as a software engineer, picked up growth marketing along the way, 
 
 On any given day I'm usually building **AI automations in n8n** that connect OpenAI/ChatGPT into painful manual processes, developing the **Next.js / MERN** codebase behind it, and running the **technical SEO, GEO & AEO** work that gets it seen — in classic Google search and in AI Overviews, ChatGPT Search, Perplexity, and Gemini.
 
-- 🔭 Currently working as **Digital Marketing Manager @ Durbar Digital**
+- 🔭 Currently working as **Digital Marketing Manager @ A Big Shout Out**
 - 🌱 Deepening my skills in AI workflow automation, data structures & algorithms
 - 🎓 B.Tech CSE, **KIIT University** — CGPA 9.0/10
 - 🌍 5+ years experience · 60+ projects delivered · 4 companies worked
